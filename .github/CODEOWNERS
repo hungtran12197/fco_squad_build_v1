@@ -1,0 +1,15 @@
+# File lõi: mọi thay đổi phải do chủ repo duyệt qua PR.
+# Thay <chu-repo> bằng username GitHub của bạn sau khi push (xem HUONG-DAN-GIT-CLOUDFLARE.md).
+
+/wrangler.toml                    @<chu-repo>
+/src/worker.js                    @<chu-repo>
+/src/merge.js                     @<chu-repo>
+/public/js/api.js                 @<chu-repo>
+/package.json                     @<chu-repo>
+/package-lock.json                @<chu-repo>
+/scripts/guard.mjs                @<chu-repo>
+/protected-files.json             @<chu-repo>
+/AGENTS.md                        @<chu-repo>
+/CLAUDE.md                        @<chu-repo>
+/.cursor/rules/protected-files.mdc @<chu-repo>
+/.github/CODEOWNERS               @<chu-repo>

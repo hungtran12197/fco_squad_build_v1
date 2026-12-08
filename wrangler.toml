@@ -1,0 +1,23 @@
+name = "fco-squad-builder"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+# Giao diện tĩnh (index.html, styles.css, js/*)
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+# /api/* và /img phải vào Worker trước, không để rơi vào fallback index.html
+run_worker_first = ["/api/*", "/img"]
+
+# --- Tuỳ chọn: KV để khỏi tốn CPU dựng bootstrap mỗi lần cache hết hạn ---
+# Chỉ bật khi gói Workers của bạn cho phép (Free plan vẫn tạo được KV).
+# 1) npx wrangler kv namespace create BOOT
+# 2) dán id trả về vào dòng id bên dưới, bỏ dấu # ở 3 dòng này
+# 3) npx wrangler deploy
+# 4) node scripts/warm.mjs && npx wrangler kv key put "bootstrap:v1" --path bootstrap.json --binding BOOT --remote
+#
+# [[kv_namespaces]]
+# binding = "BOOT"
+# id = "dán_id_ở_đây"

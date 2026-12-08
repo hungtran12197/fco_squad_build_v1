@@ -1,0 +1,89 @@
+{
+  "note": "Sinh tự động bởi scripts/guard.mjs — đừng sửa tay. Chốt lại bằng: node scripts/guard.mjs --update",
+  "updatedAt": "2026-12-08T05:21:10.547Z",
+  "files": [
+    {
+      "path": "wrangler.toml",
+      "tier": "locked",
+      "reason": "Cấu hình deploy: assets, run_worker_first, KV",
+      "sha256": "d54d871650daf3ce0244781e3233f15bc982f4c1d3ed6f0221cc4b4cced7c597"
+    },
+    {
+      "path": "src/worker.js",
+      "tier": "locked",
+      "reason": "Router 6 route + header giả lập + cache",
+      "sha256": "c15ae9be7630df34ddf5d34b137b0f784bc2a4d4d8ddc13e67f0dc5db5cb3cf6"
+    },
+    {
+      "path": "src/merge.js",
+      "tier": "locked",
+      "reason": "Hợp đồng dữ liệu với nguồn",
+      "sha256": "868730481eb62c84114b87e3b08493b24f61b8d8195228284a6d6154e72ef3b0"
+    },
+    {
+      "path": "public/js/api.js",
+      "tier": "locked",
+      "reason": "Hợp đồng API giữa UI và Worker",
+      "sha256": "e83f029208becebff98fed73cb3b2d8c07ec084a0aef1fa2ba1fd5005e19780f"
+    },
+    {
+      "path": "package.json",
+      "tier": "locked",
+      "reason": "Script build/deploy + dependency",
+      "sha256": "b0aa545c1e718faa5c0fbb9e565e7955b59cf194c7a560b6e8fa9e676501ad62"
+    },
+    {
+      "path": "scripts/guard.mjs",
+      "tier": "locked",
+      "reason": "Bộ khoá file lõi",
+      "sha256": "02ea2e529cd7d348e73ad30732d27538a41c8f91f4596e2530f157741dd84e81"
+    },
+    {
+      "path": "AGENTS.md",
+      "tier": "locked",
+      "reason": "Luật cho mọi agent",
+      "sha256": "e33ccb61ce685aecee50314d2e2038316d8d8416d05a012e79e0dc9082170042"
+    },
+    {
+      "path": "CLAUDE.md",
+      "tier": "locked",
+      "reason": "Luật cho Claude Code",
+      "sha256": "a2adef636245be4703602519cf45e578503ecce4a1fbf21560016d75d6b7e2b4"
+    },
+    {
+      "path": ".cursor/rules/protected-files.mdc",
+      "tier": "locked",
+      "reason": "Luật cho Cursor",
+      "sha256": "184e8570d2144f07da099c093e7fd848600856067bcaf40fb0d5970d3240e47b"
+    },
+    {
+      "path": ".github/CODEOWNERS",
+      "tier": "locked",
+      "reason": "Người duyệt file lõi",
+      "sha256": "b992b75080dd51e657ee4680dd3fa88e5033753bc821284c41f1c0fc097ab499"
+    },
+    {
+      "path": "protected-files.json",
+      "tier": "locked",
+      "reason": "Manifest (tự tham chiếu, không hash được)"
+    },
+    {
+      "path": "public/index.html",
+      "tier": "watch",
+      "reason": "Sửa thì phải tăng ?v=N",
+      "sha256": "0dae8453abc2fa95e27606245b9ee477fb1c487b22367b28b5e5d9c26be0c890"
+    },
+    {
+      "path": "public/js/app.js",
+      "tier": "watch",
+      "reason": "UI chính",
+      "sha256": "3c080a2f2924fd13828def521cbc7d31a1bc4425896082bb0c0dd2c48121e58e"
+    },
+    {
+      "path": "public/styles.css",
+      "tier": "watch",
+      "reason": "Giao diện",
+      "sha256": "8ce490282057cdc479bffb282c0cfa8f43e50483ab943ee49e931718a4b2d8f7"
+    }
+  ]
+}

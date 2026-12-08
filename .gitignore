@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+dist/
+.dev.vars
+.env
+.env.*
+bootstrap.json
+*.log
+.DS_Store

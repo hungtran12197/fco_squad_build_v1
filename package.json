@@ -1,0 +1,20 @@
+{
+  "name": "fco-squad-builder-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "warm": "node scripts/warm.mjs",
+    "test": "node --test tests/*.test.js tests/*.test.mjs",
+    "guard": "node scripts/guard.mjs",
+    "guard:list": "node scripts/guard.mjs --list",
+    "guard:update": "node scripts/guard.mjs --update",
+    "verify": "node scripts/guard.mjs && node --test tests/*.test.js tests/*.test.mjs",
+    "build": "npm run verify"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

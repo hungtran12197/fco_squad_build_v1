@@ -1,0 +1,29 @@
+---
+description: fco-squad-builder — luật file lõi
+alwaysApply: true
+---
+
+Repo này có bộ khoá file lõi. Luật đầy đủ ở `AGENTS.md`, đây là phần bắt buộc nhớ:
+
+**KHÔNG được sửa (đổi là build đỏ, không deploy được):**
+
+- `wrangler.toml`
+- `src/worker.js`
+- `src/merge.js`
+- `public/js/api.js`
+- `package.json`
+- `scripts/guard.mjs`
+- `AGENTS.md`, `CLAUDE.md`, file này, `.github/CODEOWNERS`
+
+**Được sửa nhưng phải giữ hợp đồng:**
+
+- `public/js/*.js` (trừ `api.js`) — không đổi tên hàm export đang được import
+- `public/styles.css`
+- `public/index.html` — nhớ tăng `?v=N` trong thẻ script
+- `tests/*` — chỉ thêm test, không sửa test để pass
+
+**Cấm:** chạy `node scripts/guard.mjs --update`; thêm dependency mới khi chưa được
+đồng ý; đổi `UPSTREAM` / `UA` / `BASE_HEADERS` / `run_worker_first` / 6 route API;
+hardcode mùa giải.
+
+**Trước khi báo xong:** `npm ci && npm run verify`.
